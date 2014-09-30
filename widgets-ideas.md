@@ -77,3 +77,10 @@ if result match good with wikipedia result, display start-text of wikipedia text
 * `tetris`
 
 if anyone search for a specific game like snake or tetris, the game appear as widget which can be play instant
+
+### calendar
+
+* `12 June`
+* `29 Nov. 2015`
+
+* show calender which show the typed date
