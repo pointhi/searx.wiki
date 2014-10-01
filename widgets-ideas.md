@@ -84,3 +84,10 @@ if anyone search for a specific game like snake or tetris, the game appear as wi
 * `29 Nov. 2015`
 
 * show calender which show the typed date
+
+### chemistry
+
+* `H2O`
+* `O2+H2=H2O`
+
+http://www.wolframalpha.com/
