@@ -91,3 +91,10 @@ if anyone search for a specific game like snake or tetris, the game appear as wi
 * `O2+H2=H2O`
 
 http://www.wolframalpha.com/
+
+### whois 
+
+* `searx.tk`
+* `1.1.1.1`
+
+https://en.wikipedia.org/wiki/Whois
