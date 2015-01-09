@@ -1,3 +1,5 @@
+* mark rss-download in meta-informations
+
 ### suggestions
 
 * detect spelling error using provided suggestions
