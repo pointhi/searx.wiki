@@ -7,3 +7,4 @@
 * show price (probably converted)
 * hide results which are commercial (price)
 * ```<p class="result-content">``` around show media result
+* deezer-engine, fix show media iframe
