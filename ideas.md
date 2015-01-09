@@ -2,7 +2,8 @@
 
 * detect spelling error using provided suggestions
 
-### music
+### music/video
 
 * show price (probably converted)
 * hide results which are commercial (price)
+* ```<p class="result-content">``` around show media result
