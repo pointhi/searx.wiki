@@ -1,0 +1,6 @@
+
+http://blog.faroo.com/2012/06/07/improved-edit-distance-based-spelling-correction/
+
+https://www.quora.com/What-are-some-algorithms-of-spelling-correction-that-were-used-by-search-engine/answer/Wolf-Garbe
+
+https://github.com/wolfgarbe/symspell
