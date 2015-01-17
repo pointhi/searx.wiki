@@ -29,6 +29,7 @@ parse geodata strings and display converted results + map as widget
 parse simple calculations and display result
 
 http://gamma.sympy.org/
+
 http://blog.erezsh.com/how-to-write-a-calculator-in-70-python-lines-by-writing-a-recursive-descent-parser/
 
 ### weatherdata
