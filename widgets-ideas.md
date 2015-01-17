@@ -100,3 +100,5 @@ http://www.wolframalpha.com/
 * `1.1.1.1`
 
 https://en.wikipedia.org/wiki/Whois
+
+https://code.google.com/p/pywhois/
