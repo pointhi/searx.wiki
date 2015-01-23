@@ -20,11 +20,17 @@ Question: How to detect questions, and how to answer them.
 ## Litarature
 
 https://en.wikipedia.org/wiki/Information_retrieval
+
 https://en.wikipedia.org/wiki/Information_extraction
+
 https://en.wikipedia.org/wiki/Discourse_analysis
+
 https://en.wikipedia.org/wiki/Document_classification
+
 https://en.wikipedia.org/wiki/Text_linguistics
+
 https://en.wikipedia.org/wiki/Semantics
+
 https://en.wikipedia.org/wiki/Morphology_%28linguistics%29
 
 ## Example-Questions
