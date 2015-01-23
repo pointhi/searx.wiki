@@ -37,6 +37,8 @@ http://rtw.ml.cmu.edu/rtw/
 
 http://text-processing.com/
 
+http://sourceforge.net/projects/openephyra/
+
 http://pyke.sourceforge.net/index.html
 
 https://en.wikipedia.org/wiki/Natural_language_user_interface
