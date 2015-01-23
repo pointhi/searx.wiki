@@ -31,6 +31,8 @@ http://www.nltk.org/api/nltk.sem.html#module-nltk.sem
 
 https://github.com/bwbaugh/causeofwhy
 
+http://www.qanus.com/
+
 http://rtw.ml.cmu.edu/rtw/
 
 http://text-processing.com/
