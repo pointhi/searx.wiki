@@ -19,6 +19,8 @@ Question: How to detect questions, and how to answer them.
 
 ## Litarature
 
+http://www.nltk.org/
+
 http://pyke.sourceforge.net/index.html
 
 https://en.wikipedia.org/wiki/Question_answering
