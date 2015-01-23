@@ -53,6 +53,8 @@ https://en.wikipedia.org/wiki/Semantics
 
 https://en.wikipedia.org/wiki/Morphology_%28linguistics%29
 
+http://www.alicebot.org/aiml.html
+
 ## Example-Questions
 
 ### How much fuel stations are in New York?
