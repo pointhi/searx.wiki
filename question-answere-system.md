@@ -19,6 +19,10 @@ Question: How to detect questions, and how to answer them.
 
 ## Litarature
 
+https://en.wikipedia.org/wiki/Question_answering
+
+https://en.wikipedia.org/wiki/Knowledge_base
+
 https://en.wikipedia.org/wiki/Information_retrieval
 
 https://en.wikipedia.org/wiki/Information_extraction
