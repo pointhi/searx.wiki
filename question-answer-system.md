@@ -10,7 +10,7 @@ Question: How to detect questions, and how to answer them.
   * space != word separating (New York, fuel station)
   * detect split words (```from```, ```are in```) which seperating 
 
-* if the system goes more intelligent, it requires more power/time
+* if the system become more intelligent, it requires more power/time
   * limit to specific subset of qestions, type how questions are detected, only english?
   * question inicator (if the word ```qr``` or ```qr-code``` isn't in the query, nothing in this way is required)
 
