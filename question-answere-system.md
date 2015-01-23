@@ -21,6 +21,8 @@ Question: How to detect questions, and how to answer them.
 
 http://www.nltk.org/
 
+http://www.nltk.org/howto/chat80.html
+
 http://pyke.sourceforge.net/index.html
 
 https://en.wikipedia.org/wiki/Question_answering
