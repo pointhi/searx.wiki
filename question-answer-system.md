@@ -27,6 +27,8 @@ https://web.archive.org/web/20081208003157/http://acl.ldc.upenn.edu/J/J82/J82-30
 
 http://www.nltk.org/_modules/nltk/sem/chat80.html
 
+http://www.nltk.org/api/nltk.sem.html#module-nltk.sem
+
 http://text-processing.com/
 
 http://pyke.sourceforge.net/index.html
