@@ -47,6 +47,20 @@ http://www.nltk.org/
 
 http://www.nltk.org/api/nltk.sem.html#module-nltk.sem
 
+#### NLPY (Natural Language Processing on Python)
+
+https://pypi.python.org/pypi/nlpy/0.0.1
+
+http://nlpy.org/
+
+#### quepy (A framework to convert natural language to database queries.)
+
+https://pypi.python.org/pypi/quepy/0.2
+
+http://quepy.readthedocs.org/en/latest/tutorial.html
+
+http://quepy.machinalis.com/
+
 #### MontyLingua (A Free, Commonsense-Enriched Natural Language Understander for English)
 
 https://pypi.python.org/pypi/MontyLingua/2.1
