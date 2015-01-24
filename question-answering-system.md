@@ -47,6 +47,18 @@ http://www.nltk.org/
 
 http://www.nltk.org/api/nltk.sem.html#module-nltk.sem
 
+#### MontyLingua (A Free, Commonsense-Enriched Natural Language Understander for English)
+
+https://pypi.python.org/pypi/MontyLingua/2.1
+
+https://en.wikipedia.org/wiki/MontyLingua
+
+#### ProjetPP (Question answering framework)
+
+http://projetpp.github.io/
+
+https://github.com/ProjetPP
+
 #### PYKE (knowledge-based inference engine)
 
 http://pyke.sourceforge.net/index.html
