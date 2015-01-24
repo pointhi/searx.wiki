@@ -39,6 +39,8 @@ http://www.alicebot.org/aiml.html
 
 http://pyaiml.sourceforge.net/
 
+https://stackoverflow.com/questions/15996951/aiml-for-intelligent-answering-engine
+
 #### NLTK (Natural Language Toolkit)
 
 http://www.nltk.org/
