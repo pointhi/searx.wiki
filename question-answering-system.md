@@ -95,6 +95,8 @@ https://en.wikipedia.org/wiki/Natural_language_user_interface
 
 https://en.wikipedia.org/wiki/Question_answering
 
+https://en.wikipedia.org/wiki/Named-entity_recognition
+
 https://en.wikipedia.org/wiki/Knowledge_base
 
 https://en.wikipedia.org/wiki/Information_retrieval
