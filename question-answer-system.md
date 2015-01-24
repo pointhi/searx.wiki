@@ -19,7 +19,9 @@ Question: How to detect questions, and how to answer them.
 
 ## Litarature
 
-http://www.nltk.org/
+### Existing Frameworks, Systems
+
+#### Chat80 (natural language system base in the domain of world geography)
 
 http://www.nltk.org/howto/chat80.html
 
@@ -27,7 +29,23 @@ https://web.archive.org/web/20081208003157/http://acl.ldc.upenn.edu/J/J82/J82-30
 
 http://www.nltk.org/_modules/nltk/sem/chat80.html
 
+#### AIML (Artificial Intelligence Markup Language)
+
+http://www.alicebot.org/aiml.html
+
+http://pyaiml.sourceforge.net/
+
+#### NLTK (Natural Language Toolkit)
+
+http://www.nltk.org/
+
 http://www.nltk.org/api/nltk.sem.html#module-nltk.sem
+
+#### PYKE (knowledge-based inference engine)
+
+http://pyke.sourceforge.net/index.html
+
+#### Other
 
 https://github.com/bwbaugh/causeofwhy
 
@@ -39,7 +57,7 @@ http://text-processing.com/
 
 http://sourceforge.net/projects/openephyra/
 
-http://pyke.sourceforge.net/index.html
+### Wikipedia
 
 https://en.wikipedia.org/wiki/Natural_language_user_interface
 
@@ -61,7 +79,7 @@ https://en.wikipedia.org/wiki/Semantics
 
 https://en.wikipedia.org/wiki/Morphology_%28linguistics%29
 
-http://www.alicebot.org/aiml.html
+
 
 ## Example-Questions
 
