@@ -19,6 +19,10 @@ Question: How to detect questions, and how to answer them.
 
 ## Litarature
 
+### Courses
+
+https://www.youtube.com/watch?v=DAHZPL6voc4
+
 ### Existing Frameworks, Systems
 
 #### Chat80 (natural language system base in the domain of world geography)
