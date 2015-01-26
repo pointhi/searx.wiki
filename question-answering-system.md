@@ -77,6 +77,12 @@ https://github.com/ProjetPP
 
 http://pyke.sourceforge.net/index.html
 
+#### spaCy : Industrial-strength NLP
+
+http://honnibal.github.io/spaCy/
+
+https://news.ycombinator.com/item?id=8942783
+
 #### Other
 
 https://github.com/bwbaugh/causeofwhy
