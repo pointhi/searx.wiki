@@ -1,0 +1,53 @@
+{{Baustelle}}
+{{Du darfst}}
+
+{{Infobox Software
+| Name            = searx
+| Logo            = [[File:Searx logo.svg|frameless|Searx logo]]
+| Screenshot      = 
+| Beschreibung    = freie, hackbare Metasuchmaschine
+| Hersteller      = 
+| Erscheinungsjahr =
+| AktuelleVersion = 0.7.0
+| AktuelleVersionFreigabeDatum = 3. Februar 2015
+| Betriebssystem  = [[plattformunabhängigkeit|plattformübergreifend]] ([[Python (Programmiersprache)|Python]])
+| Kategorie       = [[Metasuchmaschine]], [[Proxy (Rechnernetz)|Proxy]]
+| Lizenz          = [[GNU Affero General Public License|AGPL]] ([[Freie Software]])
+| Deutsch         = ja
+| Website         = [https://github.com/asciimoo/searx github.com/asciimoo/searx]
+}}
+
+[[File:Searx search wikipedia.png|thumb|400px|Suche nach "Wikipedia" in searx]]
+
+searx ist eine [[Freie Software|freie]] [[Metasuchmaschine]] welche unter der [[GNU Affero General Public License|AGPL3+]]<ref>[https://github.com/asciimoo/searx/blob/master/LICENSE LICENSE]. in [[GitHub]]. Abgerufen am 10. Februar 2015.</ref> lizenziert ist. Wichtiges Ziel ist dabei der Schutz der [[Privatsphäre]].<ref>[https://github.com/asciimoo/searx/blob/master/README.rst README.rst]. in [[GitHub]]. Abgerufen am 10. Februar 2015.</ref>
+
+== Funktionsweise ==
+
+searx ist eine [[Metasuchmaschine]] und bezieht seine Suchergebnisse deshalb von anderen Suchmaschinen, welche zusammengefasst und mit anderen Daten angereichert werden. Dazu werden kommerzielle Suchanbieter wie [[Google]] oder [[Bing (Suchmaschine)|Bing]] und [[Open Source]] Quellen wie [[Yacy]], [[Gigablast]], [[OpenStreetMap]] oder [[Wikipedia]] verwendet. Derzeit (Stand: Februar 2015) sind etwa 50 Suchmaschinen verfügbar<ref>[https://github.com/asciimoo/searx/blob/master/searx/settings.yml settings.yml]. in [[GitHub]]. Abgerufen am 10. Februar 2015.</ref>, welche je nach Suchkategorie und Server Konfiguration genutzt werden können.
+
+Entwickelt wird searx in [[Python (Programmiersprache)|Python]], und kann mithilfe von [[uwsgi]] auf eigenen Servern installiert werden.<ref>[http://linuxundich.de/gnu-linux/open-source-metasuchmaschine-searx-unter-debian-oder-ubuntu-installieren Open-Source-Metasuchmaschine Searx unter Debian oder Ubuntu installieren]</ref>
+
+== Besondere Funktionen ==
+
+* [[Tracking|Trackingfrei]]
+* [[Suchmaschine|Suchmaschinen]] sind frei wählbar
+* Unterstützung verschiedener Suchsprachen
+* Unterstützung sogenannter !bangs, um die Suche zu spezialisieren <ref>[https://github.com/asciimoo/searx/issues/28 searx/issues/28]. in [[GitHub]]</ref>
+* Suchmaschinen werden [[Parallele Programmierung|parallel]] abgefragt
+* Möglichkeit zur [[Autovervollständigung]] während der Eingabe <ref>[https://twitter.com/Searx_engine/status/449940672259563521 https://twitter.com/Searx_engine/status/449940672259563521]</ref>
+* Anonymisieren gefundener Bilder mithilfe eines internen [[Proxy (Rechnernetz)|Proxys]]
+* Nutzung von [[Hypertext Transfer Protocol Secure|HTTPS]] falls möglich. Unter anderem werden Regeln von [[HTTPS Everywhere]] dazu eingesetzt.<ref>[https://github.com/asciimoo/searx/pull/97 searx/pull/97]. in [[GitHub]]</ref>
+
+== Weblinks ==
+
+* [http://searx.me Offizielle searx-Instanz]
+* [https://github.com/asciimoo/searx Projektseite]
+* [http://stats.searx.oe5tpo.com Onlinestatus bekannter searx-Instanzen]
+* [https://twitter.com/Searx_engine Twitter Account]
+
+== Einzelnachweise ==
+
+<references />
+
+[[Kategorie:Freie Such-Software]]
+[[Kategorie:Metasuchmaschine]]
