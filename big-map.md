@@ -6,6 +6,12 @@ https://wiki.openstreetmap.org/wiki/Tile_servers
 
 http://mapicons.nicolasmollet.com/
 
+#### ui-icons
+
+http://iconmonstr.com/
+
+https://icomoon.io/
+
 ### routing
 
 #### car
