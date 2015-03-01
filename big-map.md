@@ -2,6 +2,10 @@
 
 https://wiki.openstreetmap.org/wiki/Tile_servers
 
+### icons
+
+http://mapicons.nicolasmollet.com/
+
 ### routing
 
 #### car
