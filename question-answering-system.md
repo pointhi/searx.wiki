@@ -17,6 +17,26 @@ Question: How to detect questions, and how to answer them.
 * spell-correction
   * don't be limited by simple spelling errors
 
+## Databases
+
+### Freebase.com
+
+http://www.freebase.com
+
+https://www.freebase.com/query
+
+### wikidata.org
+
+www.wikidata.org
+
+https://tools.wmflabs.org/autolist/autolist1.html?
+
+### Openstreetmap.org
+
+www.openstreetmap.org
+
+http://overpass-turbo.eu
+
 ## Litarature
 
 ### Courses
