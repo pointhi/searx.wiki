@@ -33,16 +33,16 @@ based on this translation table, we can merge results, and display key value pai
 the search engines returning results like the following style, which can be processed by searx. The translation table to display that informations are already designed in the example before.
 
 ```python
-rdf_results=[{'searx:date_of_birth':{'values':['2015-10-05']}
-             ,'searx:title':{'values':['this is some person']}}
-            ,{'searx:date_of_birth':{'values':['2015-10-05']}
-             ,'searx:name':{'values':['some persons name']}
-             ,'searx:date_of_death':{'values':['2095-10-05']}}]
+rdf_results=[{'searx:date_of_birth':['2015-10-05']
+             ,'searx:title':['this is some person']}
+            ,{'searx:date_of_birth':['2015-10-05']
+             ,'searx:name':['some persons name']
+             ,'searx:date_of_death':['2095-10-05']}]
 ```
 
 ### Engine to RDF
 
-we cannot tranlate key value pairs using long if else statements, so we should use a hashmap.
+we should not parse key value pairs using long if else statements, so we could instead use a hashmap.
 
 exampel for wikidata:
 * we have to translate wikidata key to rdf key
@@ -54,7 +54,39 @@ wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
                 ,'P570':{'rdf':'searx:date_of_death', 'format': string_to_date}}
 ```
 
-## rdf documents:
+## rdf data model
 
-* GEO: http://www.w3.org/2003/01/geo/wgs84_pos
-* http://dublincore.org/documents/2012/06/14/dcmi-terms/
+#### general
+
+based on: http://dublincore.org/documents/2012/06/14/dcmi-terms
+
+|     RDF Node      | Datatype  |                Information               |
+|-------------------|-----------|------------------------------------------|
+| dc:title          | string    | A name given to the resource             |
+| dc:description    | string    | An account of the resource               |
+| dc:language       | string    | A language of the resource               |
+| dc:creator        | string    | An entity primarily responsible for making the resource | 
+| dc:publisher      | string    | An entity responsible for making the resource available |
+| dc:relation       | string    | A related resource                       |
+| dc:source         | string    | A related resource from which the described resource is derived |
+| dc:subject        | ?         | The topic of the resource                |
+| dc:type           | ?         | The nature or genre of the resource      |
+| dc:abstract       | string    | A summary of the resource.               |
+
+#### geodata
+
+based on: http://www.w3.org/2003/01/geo/wgs84_pos
+
+|     RDF Node      | Datatype  |                Information               |
+|-------------------|-----------|------------------------------------------|
+| geo:lat           | double    | The WGS84 latitude of a SpatialThing     |
+| geo:long          | double    | The WGS84 longitude of a SpatialThing    |
+| geo:alt           | double    | The WGS84 altitude of a SpatialThing     |
+
+own design (probably there is an official one which we can use)
+
+|     RDF Node      | Datatype  |                Information               |
+|-------------------|-----------|------------------------------------------|
+| osm:node          | long      | ID of the OSM Node                       |
+| osm:way           | long      | ID of the OSM Way                        |
+| osm:relation      | long      | ID of the OSM Relation                   |
