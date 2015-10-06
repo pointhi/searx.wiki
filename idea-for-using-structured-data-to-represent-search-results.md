@@ -53,3 +53,8 @@ wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
                 ,'P569':{'rdf':'searx:date_of_birth', 'format': string_to_date}
                 ,'P570':{'rdf':'searx:date_of_death', 'format': string_to_date}}
 ```
+
+## rdf documents:
+
+* GEO: http://www.w3.org/2003/01/geo/wgs84_pos
+* http://dublincore.org/documents/2012/06/14/dcmi-terms/
