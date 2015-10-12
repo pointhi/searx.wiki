@@ -56,6 +56,9 @@ wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
 
 ## rdf data model
 
+schema.org
+
+
 #### general
 
 based on: http://dublincore.org/documents/2012/06/14/dcmi-terms
