@@ -56,7 +56,7 @@ wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
 
 ## rdf data model
 
-schema.org
+http://schema.org
 
 
 #### general
