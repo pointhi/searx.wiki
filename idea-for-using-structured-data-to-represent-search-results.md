@@ -54,10 +54,32 @@ wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
                 ,'P570':{'rdf':'searx:date_of_death', 'format': string_to_date}}
 ```
 
-## rdf data model
+## schema.org
 
 http://schema.org
 
+#### Thing
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| description          | Text          | A short description of the item.                    |
+| image                | ImageObject   | An image of the item.                               |
+| sameAs               | URL           | URL of a reference Web page                         |
+| url                  | URL           | URL of the item.                                    |
+| name                 | Text          | The name of the item.                               |
+| alternateName        | Text          | An alias for the item.                              |
+
+#### ImageObject 
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| representativeOfPage | Boolean       | Image is representative of the content of the page. |
+| thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
+| contentUrl           | URL           | Actual bytes of the media object                    |
+| height               | int (todo)    | The height of the item.                             |
+| width                | int (todo)    | The width of the item.                              |
+
+## rdf data model
 
 #### general
 
