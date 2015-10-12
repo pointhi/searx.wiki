@@ -79,6 +79,30 @@ http://schema.org
 | height               | int (todo)    | The height of the item.                             |
 | width                | int (todo)    | The width of the item.                              |
 
+### Example
+
+http://schema.org/WebSite
+
+First examples
+
+TODO: probably using arrays ?
+
+```python
+results={'@type':'WebSite'
+        ,'headline': 'some search result'
+        ,'description':'this is some description'
+        ,'inLanguage':'de_DE'
+        ,'url':'http://example.org'
+        ,'image': {'@type':'ImageObject'
+                  ,'contentUrl':'http://example.org/image.jpg'
+                  ,'url':'http://example.org'
+                  ,'thumbnail': {'@type':'ImageObject'
+                                ,'contentUrl':'http://example.org/image_small.jpg'
+                                }
+                  }
+        }
+```
+
 ## rdf data model
 
 #### general
