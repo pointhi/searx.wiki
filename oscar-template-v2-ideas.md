@@ -6,6 +6,7 @@
 * rewrite grunt scripts to use better tools (css compress, typscript,...)
 * better coloring?
 * add searx button at top (instead of searx text)
+* better visual appearance when using bang syntax (tags https://github.com/asciimoo/searx/issues/338)
 
 ## Implement special result display scripts (js based)
 
