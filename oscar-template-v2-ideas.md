@@ -5,6 +5,7 @@
 * using typescript (to allow usage of multible files and easy OOP programming)
 * rewrite grunt scripts to use better tools (css compress, typscript,...)
 * better coloring?
+* add searx button at top (instead of searx text)
 
 ## Implement special result display scripts (js based)
 
