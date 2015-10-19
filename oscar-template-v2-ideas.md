@@ -7,6 +7,8 @@
 * better coloring?
 * add searx button at top (instead of searx text)
 * better visual appearance when using bang syntax (tags https://github.com/asciimoo/searx/issues/338)
+* the search filters are not nice on little displays (probably something to slide?)
+* the infobox should be showed comprimized on the top when working on small screen
 
 ## Implement special result display scripts (js based)
 
