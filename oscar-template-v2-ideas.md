@@ -1,0 +1,34 @@
+## Ideas
+
+* Using the new Bootstrap 4?
+* unified result template
+* using typescript (to allow usage of multible files and easy OOP programming)
+* rewrite grunt scripts to use better tools (css compress, typscript,...)
+* better coloring?
+
+## Implement special result display scripts (js based)
+
+implementing wrapper functions which provide a clean html5 interface (without need of using js inside the result to view data), and which could be loaded seperatly (when needed)
+
+#### Charts
+
+* http://www.chartjs.org
+* http://www.jqplot.com
+
+What has to be implemented (beside of default bootstrap charts):
+
+#### Map
+
+* http://leafletjs.com
+
+What has to be implemented:
+
+* Display of Map
+* Sidebar to change layer, zooming, and other functions
+* display geojson
+* display moving geojson, using data loaded from an api
+* search inside map
+
+## Some links
+
+* http://themes.getbootstrap.com/products/dashboard
