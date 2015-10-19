@@ -33,6 +33,11 @@ What has to be implemented:
 * display moving geojson, using data loaded from an api
 * search inside map
 
+## useful plugins
+
+* http://www.eyecon.ro/bootstrap-tabdrop/
+* https://clu3.github.io/bootstro.js/
+
 ## Some links
 
 * http://themes.getbootstrap.com/products/dashboard
