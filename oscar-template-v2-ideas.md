@@ -68,6 +68,11 @@ What has to be implemented:
 * http://www.eyecon.ro/bootstrap-tabdrop/
 * https://clu3.github.io/bootstro.js/
 
+## icons
+
+* https://fortawesome.github.io/Font-Awesome
+* https://erikflowers.github.io/weather-icons
+
 ## tile based layouts examples
 
 (I think a tile based layout could look realy cool)
