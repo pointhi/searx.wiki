@@ -42,6 +42,27 @@ What has to be implemented:
 
 * Automatic linebreak
 
+#### Video/Music
+
+* http://videojs.com
+* https://github.com/html5-ninja/Bootstrap-video-player-jQuery-plugin
+
+What has to be implemented:
+
+* video play of defined source
+* audio play of defined source
+
+#### Weather report (probably connected with map)
+
+some custom searx plugin
+
+What has to be implemented:
+
+* forecast
+* diagramms
+* some simple weather icons
+* probably weather map (if available)
+
 ## useful plugins
 
 * http://www.eyecon.ro/bootstrap-tabdrop/
