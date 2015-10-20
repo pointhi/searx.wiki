@@ -34,6 +34,14 @@ What has to be implemented:
 * display moving geojson, using data loaded from an api
 * search inside map
 
+#### Mathematic Forumla
+
+MathML
+
+What has to be implemented:
+
+* Automatic linebreak
+
 ## useful plugins
 
 * http://www.eyecon.ro/bootstrap-tabdrop/
