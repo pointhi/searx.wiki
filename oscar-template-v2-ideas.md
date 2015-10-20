@@ -72,12 +72,12 @@ What has to be implemented:
 
 (I think a tile based layout could look realy cool)
 
-https://www.pinterest.com/pin/163818505172381448
-https://www.pinterest.com/pin/375065475193535298
-https://www.pinterest.com/pin/478789004113066156
-https://www.pinterest.com/pin/209417451396902171
-https://www.pinterest.com/pin/494481234063155971
-http://wrapbootstrap.com/preview/WB0696K5S
+* https://www.pinterest.com/pin/163818505172381448
+* https://www.pinterest.com/pin/375065475193535298
+* https://www.pinterest.com/pin/478789004113066156
+* https://www.pinterest.com/pin/209417451396902171
+* https://www.pinterest.com/pin/494481234063155971
+* http://wrapbootstrap.com/preview/WB0696K5S
 
 ## Some links
 
