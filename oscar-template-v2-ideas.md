@@ -10,6 +10,7 @@
 * the search filters are not nice on little displays (probably something to slide?)
 * the infobox should be showed comprimized on the top when working on small screen
 * focus on accessibility (screen reader, used colors)
+* check if flexbox are helpful to provide a nice theme
 
 ## Implement special result display scripts (js based)
 
