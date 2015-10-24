@@ -6,7 +6,7 @@ This should be a list of Propertys, without double occupancy (To simplify the co
 
 Required to represent basic informations as already done in searx
 
-### Thing: [@type=Thing](https://schema.org/Thing)
+### [@type=Thing](https://schema.org/Thing)
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
@@ -14,7 +14,7 @@ Required to represent basic informations as already done in searx
 | image                | ImageObject   | An image of the item.                               |
 | url                  | URL           | URL of the item.                                    |
 
-### CreativeWork: [@type=CreativeWork](https://schema.org/CreativeWork), based on Thing
+### [@type=CreativeWork](https://schema.org/CreativeWork), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
@@ -33,12 +33,12 @@ Required to represent basic informations as already done in searx
 | typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
 | video                | VideoObject   | An embedded video object.                           |
 
-### Website: [@type=WebSite](https://schema.org/WebSite), based on CreativeWork
+### [@type=WebSite](https://schema.org/WebSite), based on CreativeWork
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 
-### MediaObject: [@type=MediaObject](https://schema.org/MediaObject), based on CreativeWork
+### [@type=MediaObject](https://schema.org/MediaObject), based on CreativeWork
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
@@ -46,41 +46,49 @@ Required to represent basic informations as already done in searx
 | height               | int (todo)    | The height of the item.                             |
 | width                | int (todo)    | The width of the item.                              |
 
-### Image: [@type=ImageObject](https://schema.org/ImageObject), based on MediaObject
+### [@type=ImageObject](https://schema.org/ImageObject), based on MediaObject
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 | representativeOfPage | Boolean       | Image is representative of the content of the page. |
 | thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
 
-### Video: [@type=VideoObject](https://schema.org/VideoObject), based on MediaObject
+### [@type=VideoObject](https://schema.org/VideoObject), based on MediaObject
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 | thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
 
-### Audio: [@type=AudioObject](https://schema.org/AudioObject), based on MediaObject
+### [@type=AudioObject](https://schema.org/AudioObject), based on MediaObject
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 
-### Source Code: [@type=SoftwareSourceCode](https://schema.org/SoftwareSourceCode), based on CreativeWork
+### [@type=SoftwareSourceCode](https://schema.org/SoftwareSourceCode), based on CreativeWork
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 | codeRepository       | URL           | Link to the repository where the un-compiled, human readable code and related code is located (SVN, github, CodePlex). |
 | programmingLanguage  | Language      | The computer programming language.                  |
 
-### Place: [@type=Place](https://schema.org/Place)
+### [@type=GeoCoordinates](https://schema.org/GeoCoordinates)
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| elevation            | Number        | The elevation of a location.                        |
+| latitude             | Number        | The latitude of a location.                         |
+| longitude            | Number        | The longitude of a location.                        |
 
-### NewsArticle: [@type=NewsArticle](https://schema.org/NewsArticle)
+### [@type=Place](https://schema.org/Place)
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
-
-useful?
+| address              | PostalAddress | Physical address of the item.                       |
+| geo                  | GeoCoordinates or *GeoShape * | The geo coordinates of the place.   |
+| containedIn          | Place         | The basic containment relation between places.      |
+| faxNumber            | Text          | The fax number.                                     |
+| logo                 | ImageObject   | An associated logo.                                 |
+| photo                | ImageObject   | A photograph of this place.                         |
+| telephone            | Text          | The telephone .                                     |
 
 ## Special Types
 
