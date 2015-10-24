@@ -6,7 +6,15 @@ This should be a list of Propertys, without double occupancy (To simplify the co
 
 Required to represent basic informations as already done in searx
 
-### Website: [@type=WebSite](https://schema.org/WebSite)
+### Thing: [@type=Thing](https://schema.org/Thing)
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| description          | Text          | A short description of the item.                    |
+| image                | ImageObject   | An image of the item.                               |
+| url                  | URL           | URL of the item.                                    |
+
+### CreativeWork: [@type=CreativeWork](https://schema.org/CreativeWork), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
@@ -16,65 +24,53 @@ Required to represent basic informations as already done in searx
 | dateCreated          | Date          | The date on which the CreativeWork was created.     |
 | dateModified         | Date          | The date on which the CreativeWork was most recently modified. |
 | datePublished        | Date          | Date of first broadcast/publication.                |
-| **description**      | Text          | A short description of the item.                    |
-| **headline**         | Text          | Headline of the article.                            |
-| **inLanguage**       | Language      | The language of the content or performance or used in an action. |
-| image                | ImageObject   | An image of the item.                               |
+| headline             | Text          | Headline of the article.                            |
+| inLanguage           | Language      | The language of the content or performance or used in an action. |
 | isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
 | keywords             | Text          | Keywords or tags used to describe this content.     |
 | license              | URL           | A license document that applies to this content     |
 | text                 | Text          | The textual content of this CreativeWork.           |
 | typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
-| **url**              | URL           | URL of the item.                                    |
 | video                | VideoObject   | An embedded video object.                           |
 
-TODO: sameAs?
+### Website: [@type=WebSite](https://schema.org/WebSite), based on CreativeWork
 
-### Image: [@type=ImageObject](https://schema.org/ImageObject)
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+
+### MediaObject: [@type=MediaObject](https://schema.org/MediaObject), based on CreativeWork
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 | contentUrl           | URL           | Actual bytes of the media object                    |
-| description          | Text          | A short description of the item.                    |
-| headline             | Text          | Headline of the article.                            |
 | height               | int (todo)    | The height of the item.                             |
-| inLanguage           | Language      | The language of the content or performance or used in an action. |
-| isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
-| license              | URL           | A license document that applies to this content     |
-| keywords             | Text          | Keywords or tags used to describe this content.     |
+| width                | int (todo)    | The width of the item.                              |
+
+### Image: [@type=ImageObject](https://schema.org/ImageObject), based on MediaObject
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
 | representativeOfPage | Boolean       | Image is representative of the content of the page. |
 | thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
-| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
-| url                  | URL           | URL of the item.                                    |
-| width                | int (todo)    | The width of the item.                              |
 
-### Video: [@type=VideoObject](https://schema.org/VideoObject)
+### Video: [@type=VideoObject](https://schema.org/VideoObject), based on MediaObject
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
-| contentUrl           | URL           | Actual bytes of the media object                    |
-| description          | Text          | A short description of the item.                    |
-| headline             | Text          | Headline of the article.                            |
-| height               | int (todo)    | The height of the item.                             |
-| inLanguage           | Language      | The language of the content or performance or used in an action. |
-| isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
-| license              | URL           | A license document that applies to this content     |
-| keywords             | Text          | Keywords or tags used to describe this content.     |
 | thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
-| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
-| url                  | URL           | URL of the item.                                    |
-| width                | int (todo)    | The width of the item.                              |
 
-### Audio: [@type=AudioObject](https://schema.org/AudioObject)
+### Audio: [@type=AudioObject](https://schema.org/AudioObject), based on MediaObject
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
 
-### Source Code: [@type=SoftwareSourceCode](https://schema.org/SoftwareSourceCode)
+### Source Code: [@type=SoftwareSourceCode](https://schema.org/SoftwareSourceCode), based on CreativeWork
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| codeRepository       | URL           | Link to the repository where the un-compiled, human readable code and related code is located (SVN, github, CodePlex). |
+| programmingLanguage  | Language      | The computer programming language.                  |
 
-### Geographic: [@type=Place](https://schema.org/Place)
+### Place: [@type=Place](https://schema.org/Place)
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
