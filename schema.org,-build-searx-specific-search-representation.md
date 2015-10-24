@@ -111,6 +111,14 @@ Required to represent basic informations as already done in searx
 
 Nice to have, ca be extended to display special results
 
+### [@type=Book](https://schema.org/Book), based on CreativeWork
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| bookEdition          | Text          | The edition of the book.                            |
+| isbn                 | Text          | The ISBN of the book.                               |
+| numberOfPages        | Integer       | The number of pages in the book.                    |
+
 ### [@type=Person](https://schema.org/Person), based on Thing
 
 |     Property         | Expected Type |                Description                          |
