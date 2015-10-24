@@ -1,5 +1,7 @@
 Hy, I would try to define a schema based on a subset of schema.org and own definitions(if nothing useful is already available), which could be used to represent search-results for searx.
 
+This should be a list of Propertys, without double occupancy (To simplify the code). It is not required that the Property is displayed or used for ranking. (But could be used in the future)
+
 ## Main Types
 
 Required to represent basic informations as already done in searx
@@ -8,6 +10,25 @@ Required to represent basic informations as already done in searx
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| alternativeHeadline  | Text          | A secondary title of the CreativeWork.              |
+| audio                | AudioObject   | An embedded audio object.                           |
+| author               | Person        | The author of this content.                         | 
+| dateCreated          | Date          | The date on which the CreativeWork was created.     |
+| dateModified         | Date          | The date on which the CreativeWork was most recently modified. |
+| datePublished        | Date          | Date of first broadcast/publication.                |
+| **description**      | Text          | A short description of the item.                    |
+| **headline**         | Text          | Headline of the article.                            |
+| **inLanguage**       | Language      | The language of the content or performance or used in an action. |
+| image                | ImageObject   | An image of the item.                               |
+| isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
+| keywords             | Text          | Keywords or tags used to describe this content.     |
+| license              | URL           | A license document that applies to this content     |
+| text                 | Text          | The textual content of this CreativeWork.           |
+| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
+| **url**              | URL           | URL of the item.                                    |
+| video                | VideoObject   | An embedded video object.                           |
+
+TODO: sameAs?
 
 ### Image: [@type=ImageObject](https://schema.org/ImageObject)
 
@@ -20,6 +41,11 @@ Required to represent basic informations as already done in searx
 | width                | int (todo)    | The width of the item.                              |
 
 ### Video: [@type=VideoObject](https://schema.org/VideoObject)
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+
+### Audio: [@type=AudioObject](https://schema.org/AudioObject)
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
