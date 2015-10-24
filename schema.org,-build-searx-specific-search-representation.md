@@ -70,7 +70,7 @@ Required to represent basic informations as already done in searx
 | codeRepository       | URL           | Link to the repository where the un-compiled, human readable code and related code is located (SVN, github, CodePlex). |
 | programmingLanguage  | Language      | The computer programming language.                  |
 
-### [@type=GeoCoordinates](https://schema.org/GeoCoordinates)
+### [@type=GeoCoordinates](https://schema.org/GeoCoordinates), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
@@ -78,7 +78,22 @@ Required to represent basic informations as already done in searx
 | latitude             | Number        | The latitude of a location.                         |
 | longitude            | Number        | The longitude of a location.                        |
 
-### [@type=Place](https://schema.org/Place)
+### [@type=ContactPoint](https://schema.org/ContactPoint), based on Thing
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+
+### [@type=PostalAddress](https://schema.org/PostalAddress), based on ContactPoint
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| addressCountry       | Text (not conform) | The country as  ISO 3166-1 alpha-2 country code. |
+| addressLocality      | Text          | The locality. For example, Mountain View.           |
+| addressRegion        | Text          | The region. For example, CA.                        |
+| postalCode           | Text          | The postal code. For example, 94043.                |
+| streetAddress        | Text          | The street address. For example, 1600 Amphitheatre Pkwy. |
+
+### [@type=Place](https://schema.org/Place), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
