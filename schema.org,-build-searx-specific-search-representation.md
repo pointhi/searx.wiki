@@ -10,8 +10,10 @@ Required to represent basic informations as already done in searx
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| alternateName        | Text          | An alias for the item.                              |
 | description          | Text          | A short description of the item.                    |
 | image                | ImageObject   | An image of the item.                               |
+| name                 | Text          | The name of the item.                               |
 | url                  | URL           | URL of the item.                                    |
 
 ### [@type=CreativeWork](https://schema.org/CreativeWork), based on Thing
@@ -103,23 +105,51 @@ Required to represent basic informations as already done in searx
 | faxNumber            | Text          | The fax number.                                     |
 | logo                 | ImageObject   | An associated logo.                                 |
 | photo                | ImageObject   | A photograph of this place.                         |
-| telephone            | Text          | The telephone .                                     |
+| telephone            | Text          | The telephone number.                               |
 
 ## Special Types
 
 Nice to have, ca be extended to display special results
 
-### Person: [@type=Person](https://schema.org/Person)
+### [@type=Person](https://schema.org/Person), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| address              | PostalAddress | Physical address of the item.                       |
+| affiliation          | Organization  | An organization that this person is affiliated with.|
+| birthDate            | Date          | Date of birth.                                      |
+| birthPlace           | Place         | The place where the person was born.                |
+| children             | Person        | A child of the person.                              |
+| colleague            | Person        | A colleague of the person.                          |
+| deathDate            | Date          | Date of death.                                      |
+| deathPlace           | Place         | The place where the person died.                    |
+| familyName           | Text          | Family name.                                        |
+| gender               | Text          | Gender of the person.                               |
+| jobTitle             | Text          | The job title of the person (for example, Financial Manager). |
+| memberOf             | Organization  | An Organization (or ProgramMembership) to which this Person or Organization belongs. |
+| nationality          | Text (not conform) | The country as  ISO 3166-1 alpha-2 country code. |
+| parent               | Person        | A parent of this person.                            |
+| sibling              | Person        | A sibling of the person.                            |
+| worksFor             | Organization  | Organizations that the person works for.            |
 
-### Organization: [@type=Organization](https://schema.org/Organization)
+### [@type=Organization](https://schema.org/Organization), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| address              | PostalAddress | Physical address of the item.                       |
+| logo                 | ImageObject   | An associated logo.                                 |
+| member               | Person        | A member of an Organization or a ProgramMembership. |
+| numberOfEmployees    | QuantitativeValue | The number of employees in an organization e.g. business. |
+| parentOrganization   | Organization  | The larger organization that this organization is a branch of, if any. |
 
-### Event: [@type=Event](https://schema.org/Event)
+### [@type=Event](https://schema.org/Event), based on Thing
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| endDate              | Date          | The end date and time of the item                    |
+| inLanguage           | Language      | The language of the content or performance or used in an action. |
+| location             | Place or PostalAddress | The location of the event, organization or action. |
+| organizer            | Person or Organization | An organizer of an Event.                  |
+| startDate            | Date          | The start date and time of the item                 |
+| endDate              | Date          |The end date and time of the item                    |
+| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
