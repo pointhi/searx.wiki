@@ -119,6 +119,18 @@ Nice to have, ca be extended to display special results
 | isbn                 | Text          | The ISBN of the book.                               |
 | numberOfPages        | Integer       | The number of pages in the book.                    |
 
+### [@type=LocalBusiness](https://schema.org/LocalBusiness), based on Place and Organization
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| openingHours         | Text          | The opening hours for a business.                   |
+
+### [@type=CivicStructure](https://schema.org/CivicStructure), based on Place
+
+|     Property         | Expected Type |                Description                          |
+|----------------------|---------------|-----------------------------------------------------|
+| openingHours         | Text          | The opening hours for a business.                   |
+
 ### [@type=Person](https://schema.org/Person), based on Thing
 
 |     Property         | Expected Type |                Description                          |
