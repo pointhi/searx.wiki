@@ -2,6 +2,8 @@ Currently, we are not able to merge/display knowledge bases like wikidata, YAGO 
 
 My Idea would be using a RDF like scheme, to convert results into a defined subset of the RDF data scheme, which could then parsed and displayed by searx. Because we have to display results in a quick manner, we are not able to iterate over the knowledge tree, so I think we have to build ourselve a database of values which are displayed by searx. (And which can also be translated later on)
 
+current progress of building a schema: [here](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
+
 ## links:
 
 http://www.w3.org/TR/rdf11-concepts/#section-Datatypes
