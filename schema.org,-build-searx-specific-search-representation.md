@@ -34,16 +34,35 @@ TODO: sameAs?
 
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| contentUrl           | URL           | Actual bytes of the media object                    |
+| description          | Text          | A short description of the item.                    |
+| headline             | Text          | Headline of the article.                            |
+| height               | int (todo)    | The height of the item.                             |
+| inLanguage           | Language      | The language of the content or performance or used in an action. |
+| isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
+| license              | URL           | A license document that applies to this content     |
+| keywords             | Text          | Keywords or tags used to describe this content.     |
 | representativeOfPage | Boolean       | Image is representative of the content of the page. |
 | thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
-| contentUrl           | URL           | Actual bytes of the media object                    |
-| height               | int (todo)    | The height of the item.                             |
+| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
+| url                  | URL           | URL of the item.                                    |
 | width                | int (todo)    | The width of the item.                              |
 
 ### Video: [@type=VideoObject](https://schema.org/VideoObject)
-
 |     Property         | Expected Type |                Description                          |
 |----------------------|---------------|-----------------------------------------------------|
+| contentUrl           | URL           | Actual bytes of the media object                    |
+| description          | Text          | A short description of the item.                    |
+| headline             | Text          | Headline of the article.                            |
+| height               | int (todo)    | The height of the item.                             |
+| inLanguage           | Language      | The language of the content or performance or used in an action. |
+| isFamilyFriendly     | Boolean       | Indicates whether this content is family friendly.  |
+| license              | URL           | A license document that applies to this content     |
+| keywords             | Text          | Keywords or tags used to describe this content.     |
+| thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
+| typicalAgeRange      | Text          | The typical expected age range, e.g. '7-9', '11-'.  |
+| url                  | URL           | URL of the item.                                    |
+| width                | int (todo)    | The width of the item.                              |
 
 ### Audio: [@type=AudioObject](https://schema.org/AudioObject)
 
