@@ -1,8 +1,8 @@
 Currently, we are not able to merge/display knowledge bases like wikidata, YAGO or DBpedia in a proper way.
 
-My Idea would be using a RDF like scheme, to convert results into a defined subset of the RDF data scheme, which could then parsed and displayed by searx. Because we have to display results in a quick manner, we are not able to iterate over the knowledge tree, so I think we have to build ourselve a database of values which are displayed by searx. (And which can also be translated later on)
+My Idea would be using a RDF like scheme, to convert results into a defined subset of the RDF data scheme, which could then parsed and displayed by searx. Because we have to display results in a quick manner, we are not able to iterate over a big knowledge tree, so I think we have to build ourselve a database of values which are displayed by searx. (And which can also be translated later on)
 
-current progress of building a schema: [here](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
+current progress of building a propper schema: [here](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
 
 ## links:
 
@@ -14,80 +14,97 @@ https://en.wikipedia.org/wiki/YAGO_%28database%29
 
 (Bottom up design)
 
-### RDF to searx results (translation table)
+### schema.org to searx results (translation table)
 
 we have to store a list of:
-* known RDF keys
-* the datatype of the key
+* known schema.org types
+* known schema.org keys
+* the datatype of the keys
 * the name of the key, which could also be translated
 
 ```python
-rdf_keys={'searx:title':{'datatype':'xsd:string', 'name':'Title'}
-         ,'searx:developer':{'datatype':'xsd:string', 'name':'Developer'}
-         ,'searx:date_of_birth':{'datatype':'xsd:date', 'name':'Born'}
-         ,'searx:date_of_death':{'datatype':'xsd:date', 'name':'Died'}}
+type_tree{'Thing' # root element
+         ,'CreativeWork':'Thing'
+         ,'WebSite,':'CreativeWork'
+         ,'MediaObject':'CreativeWork'
+         ,'ImageObject':'MediaObject'
+         ,'VideoObject':'MediaObject'
+         ,'AudioObject':'MediaObject'
+         ,'SoftwareSourceCode':'CreativeWork'
+         ,'GeoCoordinates':'Thing'
+         ,'ContactPoint':'Thing'
+         ,'PostalAddress':'ContactPoint'
+         ,'Place':'Thing'
+         ,'Organization':'Thing'
+         ,'LocalBusiness':['Place','Organization'] # a LocalBusiness is a Place as well as a Organization
+         }
+
+propertys={'description':{'type':'Thing', 'primitive_datatype':'string', 'name':'description'}
+          ,'image':{'type':'Thing', 'datatype':'ImageObject'}
+          ,'name':{'type':'Thing', 'primitive_datatype':'string', 'name':'name'}
+          ,'url':{'type':'Thing', 'primitive_datatype':'url', 'name':'url'}
+          ,'audio':{'type':'CreativeWork', 'datatype':'AudioObject'}
+          ,'author':{'type':'CreativeWork', 'datatype':'author', 'name':'author'}
+          ,'dateCreated':{'type':'CreativeWork', 'primitive_datatype':'date', 'name':'creation date'}
+          }
 ```
 
 based on this translation table, we can merge results, and display key value pairs (and other informations) on the result page.
 
-### RDF result from engine
+### schema.org results from engine
 
 the search engines returning results like the following style, which can be processed by searx. The translation table to display that informations are already designed in the example before.
 
+TODO: graphbased result representation
+
 ```python
-rdf_results=[{'searx:date_of_birth':['2015-10-05']
-             ,'searx:title':['this is some person']}
-            ,{'searx:date_of_birth':['2015-10-05']
-             ,'searx:name':['some persons name']
-             ,'searx:date_of_death':['2095-10-05']}]
+results=[{'@type':'WebSite'
+         ,'headline': 'some search result'
+         ,'description':'this is some description'
+         ,'inLanguage':'de_DE'
+         ,'url':'http://example.org'
+         },
+         {'@type':'WebSite'
+         ,'headline': 'some other search result'
+         ,'description':'this is some other description'
+         ,'inLanguage':'en_US'
+         ,'url':'http://example2.org'
+         }]
 ```
 
-### Engine to RDF
+### Engine to schema.org
 
-we should not parse key value pairs using long if else statements, so we could instead use a hashmap.
+we should not parse key value pairs using long if else statements, so we could instead use a table which defines what key is related in what way to the schema.
 
-exampel for wikidata:
-* we have to translate wikidata key to rdf key
+#### example for wikidata:
+* we have to translate wikidata key to schema.org keys
 * we have to translate datatypes (for example, string to date)
+* we have to find relations (Person which developed a CreativeWork)
 
 ```python
-wikidata_to_rdf={'P178':{'rdf':'searx:developer'}
-                ,'P569':{'rdf':'searx:date_of_birth', 'format': string_to_date}
-                ,'P570':{'rdf':'searx:date_of_death', 'format': string_to_date}}
+wikidata_to_rdf={'P178':{'key':'creator', 'type':'SoftwareApplication', 'key_type':['Person', 'Organisation']}
+                ,'P569':{'key':'birthDate', 'type':'Person', 'format': string_to_date}
+                ,'P570':{'key':'deathDate', 'type':'Person', 'format': string_to_date}}
 ```
+
+##### more detailed
+
+```python
+'P178':{'key':'creator', 'type':'SoftwareApplication', 'key_type':['Person', 'Organisation']}
+```
+
+```P178 (developer)``` (Wikidata entity) is the ```creator``` of a ```SoftwareApplication``` which can be either a ```Person``` or an ```Organisation```
 
 ## schema.org
 
-http://schema.org
+based on http://schema.org
 
-#### Thing
-
-|     Property         | Expected Type |                Description                          |
-|----------------------|---------------|-----------------------------------------------------|
-| description          | Text          | A short description of the item.                    |
-| image                | ImageObject   | An image of the item.                               |
-| sameAs               | URL           | URL of a reference Web page                         |
-| url                  | URL           | URL of the item.                                    |
-| name                 | Text          | The name of the item.                               |
-| alternateName        | Text          | An alias for the item.                              |
-
-#### ImageObject 
-
-|     Property         | Expected Type |                Description                          |
-|----------------------|---------------|-----------------------------------------------------|
-| representativeOfPage | Boolean       | Image is representative of the content of the page. |
-| thumbnail            | ImageObject   | Thumbnail image for an image or video.              |
-| contentUrl           | URL           | Actual bytes of the media object                    |
-| height               | int (todo)    | The height of the item.                             |
-| width                | int (todo)    | The width of the item.                              |
+possible schema defined [on this wiki page](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
 
 ### Example
 
-http://schema.org/WebSite
-
-First examples
-
 TODO: probably using arrays ?
+TODO: probably using graph for representation (because multible results could point to the same entity)
 
 ```python
 results={'@type':'WebSite'
@@ -104,40 +121,3 @@ results={'@type':'WebSite'
                   }
         }
 ```
-
-## rdf data model
-
-#### general
-
-based on: http://dublincore.org/documents/2012/06/14/dcmi-terms
-
-|     RDF Node      | Datatype  |                Information               |
-|-------------------|-----------|------------------------------------------|
-| dc:title          | string    | A name given to the resource             |
-| dc:description    | string    | An account of the resource               |
-| dc:language       | string    | A language of the resource               |
-| dc:creator        | string    | An entity primarily responsible for making the resource | 
-| dc:publisher      | string    | An entity responsible for making the resource available |
-| dc:relation       | string    | A related resource                       |
-| dc:source         | string    | A related resource from which the described resource is derived |
-| dc:subject        | ?         | The topic of the resource                |
-| dc:type           | ?         | The nature or genre of the resource      |
-| dc:abstract       | string    | A summary of the resource.               |
-
-#### geodata
-
-based on: http://www.w3.org/2003/01/geo/wgs84_pos
-
-|     RDF Node      | Datatype  |                Information               |
-|-------------------|-----------|------------------------------------------|
-| geo:lat           | double    | The WGS84 latitude of a SpatialThing     |
-| geo:long          | double    | The WGS84 longitude of a SpatialThing    |
-| geo:alt           | double    | The WGS84 altitude of a SpatialThing     |
-
-own design (probably there is an official one which we can use)
-
-|     RDF Node      | Datatype  |                Information               |
-|-------------------|-----------|------------------------------------------|
-| osm:node          | long      | ID of the OSM Node                       |
-| osm:way           | long      | ID of the OSM Way                        |
-| osm:relation      | long      | ID of the OSM Relation                   |
