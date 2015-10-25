@@ -14,7 +14,7 @@ https://en.wikipedia.org/wiki/YAGO_%28database%29
 
 (Bottom up design)
 
-### schema.org to searx results (translation table)
+### schema.org representation inside searx
 
 we have to store a list of:
 * known schema.org types
@@ -67,6 +67,40 @@ propertys_lookup={'Thing':{'description','image','name','url'}
 
 
 based on this translation tables, we can merge results, and display key value pairs (and other informations) on the result page.
+
+### representation of results
+
+results are normaly graphs, which can be connected rather freely. I think using an uuid for every graph node as reference would be the best sollution (and adding a lookup table which shows what graph node is referencing to this node)
+
+```python
+results={'a959977':{'@type':'WebSite'
+                   ,'headline': 'some search result'
+                   ,'description':'this is some description'
+                   ,'image':Node('66a70c6') # reference to image node
+                   ,'inLanguage':'de_DE'
+                   ,'url':'http://example.org'
+                   }
+        ,'d2fd566':{'@type':'WebSite'
+                   ,'headline': 'some other search result'
+                   ,'description':'this is some other description'
+                   ,'inLanguage':'en_US'
+                   ,'url':'http://new-example.org'
+                   }
+        ,'66a70c6':{'@type':'ImageObject'
+                   ,'contentUrl':'http://example.org/image.jpg'
+                   ,'url':'http://example.org'
+                   }
+        } #...
+```
+
+we also need a lookup table, to allow quick merging of results.
+
+```python
+results_connection_lookup={'a959977':{}
+                          ,'d2fd566':{}
+                          ,'66a70c6':{'a959977'}
+                          } #...
+```
 
 ### schema.org results from engine
 
