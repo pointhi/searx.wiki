@@ -102,6 +102,9 @@ results_connection_lookup={'a959977':{}
                           } #...
 ```
 
+TODO: probably using a ```@parent``` tag instead of lookup table?
+
+
 ### schema.org results from engine
 
 the search engines returning results like the following style, which can be processed by searx. The translation table to display that informations are already designed in the example before.
