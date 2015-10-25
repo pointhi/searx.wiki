@@ -23,21 +23,21 @@ we have to store a list of:
 * the name of the key, which could also be translated
 
 ```python
-type_tree{'Thing' # root element
-         ,'CreativeWork':'Thing'
-         ,'WebSite,':'CreativeWork'
-         ,'MediaObject':'CreativeWork'
-         ,'ImageObject':'MediaObject'
-         ,'VideoObject':'MediaObject'
-         ,'AudioObject':'MediaObject'
-         ,'SoftwareSourceCode':'CreativeWork'
-         ,'GeoCoordinates':'Thing'
-         ,'ContactPoint':'Thing'
-         ,'PostalAddress':'ContactPoint'
-         ,'Place':'Thing'
-         ,'Organization':'Thing'
-         ,'LocalBusiness':['Place','Organization'] # a LocalBusiness is a Place as well as a Organization
-         }
+type_tree={'Thing' # root element
+          ,'CreativeWork':'Thing'
+          ,'WebSite,':'CreativeWork'
+          ,'MediaObject':'CreativeWork'
+          ,'ImageObject':'MediaObject'
+          ,'VideoObject':'MediaObject'
+          ,'AudioObject':'MediaObject'
+          ,'SoftwareSourceCode':'CreativeWork'
+          ,'GeoCoordinates':'Thing'
+          ,'ContactPoint':'Thing'
+          ,'PostalAddress':'ContactPoint'
+          ,'Place':'Thing'
+          ,'Organization':'Thing'
+          ,'LocalBusiness':{'Place','Organization'} # a LocalBusiness is a Place as well as a Organization
+          }
 
 propertys={'description':{'type':'Thing', 'primitive_datatype':'string', 'name':'description'}
           ,'image':{'type':'Thing', 'datatype':'ImageObject'}
@@ -49,7 +49,24 @@ propertys={'description':{'type':'Thing', 'primitive_datatype':'string', 'name':
           }
 ```
 
-based on this translation table, we can merge results, and display key value pairs (and other informations) on the result page.
+furthermore, we can create some lookup tables, to speedup search:
+
+```python
+parent_types_lookup={'Thing':{} # root element
+                    ,'CreativeWork':{'Thing'}
+                    ,'WebSite':{'CreativeWork','Thing'}
+                    ,'MediaObject':{'CreativeWork','Thing'}
+                    ,'ImageObject':{'MediaObject','CreativeWork','Thing'}
+                    ,'VideoObject':{'MediaObject','CreativeWork','Thing'}
+                    } #...
+
+propertys_lookup={'Thing':{'description','image','name','url'}
+                 ,'CreativeWork':{'audio','author','dateCreated'}
+                 } #...
+```
+
+
+based on this translation tables, we can merge results, and display key value pairs (and other informations) on the result page.
 
 ### schema.org results from engine
 
