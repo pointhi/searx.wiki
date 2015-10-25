@@ -104,28 +104,6 @@ results_connection_lookup={'a959977':{}
 
 TODO: probably using a ```@parent``` tag instead of lookup table?
 
-
-### schema.org results from engine
-
-the search engines returning results like the following style, which can be processed by searx. The translation table to display that informations are already designed in the example before.
-
-TODO: graphbased result representation
-
-```python
-results=[{'@type':'WebSite'
-         ,'headline': 'some search result'
-         ,'description':'this is some description'
-         ,'inLanguage':'de_DE'
-         ,'url':'http://example.org'
-         },
-         {'@type':'WebSite'
-         ,'headline': 'some other search result'
-         ,'description':'this is some other description'
-         ,'inLanguage':'en_US'
-         ,'url':'http://example2.org'
-         }]
-```
-
 ### Engine to schema.org
 
 we should not parse key value pairs using long if else statements, so we could instead use a table which defines what key is related in what way to the schema.
@@ -155,10 +133,10 @@ based on http://schema.org
 
 possible schema defined [on this wiki page](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
 
-### Example
+### representation for the search engine
 
 TODO: probably using arrays ?
-TODO: probably using graph for representation (because multible results could point to the same entity)
+TODO: probably using graph for representation (because multible results could point to the same entity), otherwise it would be to complex yet
 
 ```python
 results={'@type':'WebSite'
