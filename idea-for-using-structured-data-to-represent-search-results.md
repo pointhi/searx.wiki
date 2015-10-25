@@ -10,9 +10,11 @@ http://www.w3.org/TR/rdf11-concepts/#section-Datatypes
 
 https://en.wikipedia.org/wiki/YAGO_%28database%29
 
-## basic structure
+## basic structure (schema.org)
 
-(Bottom up design)
+structure based on http://schema.org
+
+possible schema defined [on this wiki page](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
 
 ### schema.org representation inside searx
 
@@ -126,12 +128,6 @@ wikidata_to_rdf={'P178':{'key':'creator', 'type':'SoftwareApplication', 'key_typ
 ```
 
 ```P178 (developer)``` (Wikidata entity) is the ```creator``` of a ```SoftwareApplication``` which can be either a ```Person``` or an ```Organisation```
-
-## schema.org
-
-based on http://schema.org
-
-possible schema defined [on this wiki page](https://github.com/pointhi/searx/wiki/schema.org,-build-searx-specific-search-representation)
 
 ### representation for the search engine
 
