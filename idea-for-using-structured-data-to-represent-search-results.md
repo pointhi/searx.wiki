@@ -10,6 +10,24 @@ http://www.w3.org/TR/rdf11-concepts/#section-Datatypes
 
 https://en.wikipedia.org/wiki/YAGO_%28database%29
 
+## graph libraries
+
+http://igraph.org/python/doc/tutorial/tutorial.html
+https://networkx.github.io/documentation/latest/tutorial/tutorial.html
+
+### minimal requirements:
+
+* mergin of multible graphs with/without merging
+* multigraph (it's possible to have multible edges with different attributes but same nodes)
+* edges with attributes
+
+### ideas for realisation:
+
+* every result is a graph node which can be used by a real result, which means we duplicate every result node for the use of traceability. So we need different types of edges:
+ * attribute edge (a image is for example a edge from a website to an ImageObject)
+ * result edge (every result is based on one or multible results)
+ * relation edge (representing how related two edges probably are, important for possible merges, result visualisation)
+
 ## basic structure (schema.org)
 
 structure based on http://schema.org
