@@ -20,6 +20,7 @@ https://github.com/keleshev/schema
 
 http://igraph.org/python/doc/tutorial/tutorial.html
 https://networkx.github.io/documentation/latest/tutorial/tutorial.html
+http://graph-tool.skewed.de/
 
 ### minimal requirements:
 
