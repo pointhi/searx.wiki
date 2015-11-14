@@ -14,6 +14,8 @@ http://semanticweb.org/wiki/Getting_data_from_the_Semantic_Web
 
 https://tools.wmflabs.org/reasonator/
 
+https://github.com/keleshev/schema
+
 ## graph libraries
 
 http://igraph.org/python/doc/tutorial/tutorial.html
