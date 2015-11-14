@@ -10,6 +10,8 @@ http://www.w3.org/TR/rdf11-concepts/#section-Datatypes
 
 https://en.wikipedia.org/wiki/YAGO_%28database%29
 
+http://semanticweb.org/wiki/Getting_data_from_the_Semantic_Web
+
 ## graph libraries
 
 http://igraph.org/python/doc/tutorial/tutorial.html
