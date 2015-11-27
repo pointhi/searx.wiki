@@ -16,7 +16,13 @@
 
 implementing wrapper functions which provide a clean html5 interface (without need of using js inside the result to view data), and which could be loaded seperatly (when needed)
 
+#### material design?
+
 https://www.google.com/design/spec/material-design/introduction.html
+https://github.com/daemonite/material
+https://material.angularjs.org/latest/demo/checkbox
+
+nojs compalibity?
 
 #### Charts
 
