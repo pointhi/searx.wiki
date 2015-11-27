@@ -18,9 +18,9 @@ implementing wrapper functions which provide a clean html5 interface (without ne
 
 #### material design?
 
-https://www.google.com/design/spec/material-design/introduction.html
-https://github.com/daemonite/material
-https://material.angularjs.org/latest/demo/checkbox
+* https://www.google.com/design/spec/material-design/introduction.html
+* https://github.com/daemonite/material
+* https://material.angularjs.org/latest/demo/checkbox
 
 nojs compalibity?
 
