@@ -103,3 +103,7 @@ https://en.wikipedia.org/wiki/Whois
 
 https://code.google.com/p/pywhois/
 https://pypi.python.org/pypi/ipwhois
+
+### satelite/planets
+
+http://rhodesmill.org/pyephem/index.html
