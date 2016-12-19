@@ -53,6 +53,10 @@ https://web.archive.org/web/20081208003157/http://acl.ldc.upenn.edu/J/J82/J82-30
 
 http://www.nltk.org/_modules/nltk/sem/chat80.html
 
+#### rasa NLU
+
+https://github.com/golastmile/rasa_nlu
+
 #### AIML (Artificial Intelligence Markup Language)
 
 http://www.alicebot.org/aiml.html
