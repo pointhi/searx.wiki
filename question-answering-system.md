@@ -57,6 +57,12 @@ http://www.nltk.org/_modules/nltk/sem/chat80.html
 
 https://github.com/golastmile/rasa_nlu
 
+#### NLmaps
+
+https://github.com/carhaas/overpass-nlmaps
+
+http://nlmaps.cl.uni-heidelberg.de/
+
 #### AIML (Artificial Intelligence Markup Language)
 
 http://www.alicebot.org/aiml.html
