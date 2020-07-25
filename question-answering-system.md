@@ -29,7 +29,7 @@ https://www.freebase.com/query
 
 www.wikidata.org
 
-https://tools.wmflabs.org/autolist/autolist1.html?
+https://autolist.toolforge.org/autolist1.html?
 
 ### Openstreetmap.org
 
